@@ -1,1 +1,2 @@
-# book_buddy
+# Book buddy
+Book buddy is an online store 
