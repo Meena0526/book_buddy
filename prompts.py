@@ -1,6 +1,6 @@
 """BookBuddy prompts: the system prompt, multi-shot examples and the message builder.
 
-Week 2 Day 9 (topic 3: system prompts, multi-shot prompting, first look at RAG).
+
 
     SYSTEM_PROMPT      who BookBuddy is, its rules, its answer format
     FEW_SHOT           example conversations that SHOW the format (multi-shot prompting)
