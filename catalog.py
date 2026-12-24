@@ -1,7 +1,6 @@
 """BookBuddy catalogue: every book on books.toscrape.com as structured data.
 
-Week 2 Day 9. Builds on scraper.py (Day 7): instead of clean TEXT for one page,
-we collect clean RECORDS for all 1,000 books, with their category.
+W
 
     scrape_catalog()          crawl the 50 category pages -> list of book dicts (about 1 minute)
     load_catalog()            load data/books.json, scraping it first if it doesn't exist
